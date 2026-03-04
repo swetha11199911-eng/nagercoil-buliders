@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Georgia, serif;
+}
+
+/* NAVBAR */
+.navbar{
+background:#02083a;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:15px 60px;
+}
+
+/* LOGO */
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:60px;
+}
+
+.logo-text{
+color:#f4b400;
+font-weight:bold;
+font-size:16px;
+}
+
+/* MENU */
+.nav-menu{
+display:flex;
+align-items:center;
+gap:30px;
+}
+
+.nav-menu a{
+color:white;
+text-decoration:none;
+font-size:18px;
+}
+
+/* ENQUIRY BUTTON */
+.enquiry-btn{
+background:#f4c400;
+padding:8px 18px;
+border-radius:6px;
+color:black;
+font-weight:bold;
+}
+
+.enquiry-btn:hover{
+background:#ffd633;
+}
+.plan-section{
+background:white;
+padding:80px 120px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:60px;
+}
+
+/* LEFT TEXT */
+.plan-text{
+max-width:600px;
+}
+
+.plan-text h2{
+font-size:40px;
+margin-bottom:25px;
+}
+
+.plan-text h2 span{
+color:#f4b400;
+}
+
+.plan-text p{
+font-size:18px;
+line-height:1.9;
+color:#333;
+}
+
+/* RIGHT IMAGE */
+.plan-image img{
+width:450px;
+}
+.footer{
+background:#02083a;
+color:white;
+padding:60px 120px;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+/* COLUMN */
+.footer-col{
+width:30%;
+}
+
+/* LOGO */
+.logo{
+width:80px;
+margin-bottom:10px;
+}
+
+.footer h3{
+color:#f4b400;
+margin-bottom:20px;
+font-size:28px;
+}
+
+.footer p{
+line-height:1.8;
+margin-bottom:20px;
+}
+
+/* SOCIAL ICONS */
+.social i{
+font-size:28px;
+margin-right:15px;
+cursor:pointer;
+}
+
+.social .fa-instagram{color:#ff0066;}
+.social .fa-youtube{color:red;}
+.social .fa-facebook{color:#1877f2;}
+
+/* LIST */
+.footer ul{
+list-style:none;
+}
+
+.footer ul li{
+margin-bottom:12px;
+font-size:18px;
+}
+
+/* CONTACT */
+.contact-item{
+display:flex;
+align-items:center;
+margin-bottom:15px;
+gap:12px;
+}
+
+.contact-item i{
+background:#f4b400;
+color:#02083a;
+padding:8px;
+border-radius:50%;
+}
+
+</Style>
+</head>
+<body>
+<nav class="navbar">
+
+<!-- Logo -->
+<div class="logo">
+<img src="imag/logo.jpg" alt="logo">
+<div class="logo-text"></div>
+</div>
+
+<!-- Menu -->
+<div class="nav-menu">
+<a href="about.html">About Us</a>
+<a href="services.html">Services</a>
+<a href="Plan&pricing.html">Plan & Pricing</a>
+<a href="Projects.html">Projects</a>
+<a href="enquiry.html" class="enquiry-btn">Enquiry</a>
+</div> 
+ </nav>
+    <section class="building-section">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80" alt="Apartment Building">
+</section>
+<section class="services">
+    <section class="plan-section">
+
+<!-- LEFT TEXT -->
+<div class="plan-text">
+
+<h2>Plan <span>and</span> Design</h2>
+
+<p>
+Our expert team specializes in creating innovative and functional designs tailored to your needs. 
+We provide detailed planning, architectural design, and 3D modeling to bring your vision to life. 
+With a focus on efficiency, aesthetics, and sustainability, we ensure a seamless transition from concept to construction.
+</p>
+
+</div>
+
+<!-- RIGHT IMAGE -->
+<div class="plan-image">
+
+<img src="imag/sd3.a129c2433301eaca981e 1.png" alt="Plan Design">
+
+</div>
+
+</section>
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- COLUMN 1 -->
+<div class="footer-col">
+
+<img src="imag/logo.jpg" class="logo">
+
+<p>
+Nagercoil Builders offering a range of services from residential and commercial building to interior design and renovation.
+</p>
+
+<div class="social">
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-youtube"></i>
+<i class="fa-brands fa-facebook"></i>
+</div>
+
+</div>
+
+<!-- COLUMN 2 -->
+<div class="footer-col">
+
+<h3>Categories</h3>
+
+<ul>
+<li>About Us</li>
+<li>Services</li>
+<li>Plans and Pricing</li>
+<li>Projects</li>
+</ul>
+
+</div>
+
+<!-- COLUMN 3 -->
+<div class="footer-col">
+
+<h3>Contact Us</h3>
+
+<div class="contact-item">
+<i class="fa-solid fa-phone"></i>
+<span>+91 9597751076, 9443102048</span>
+</div>
+
+<div class="contact-item">
+<i class="fa-solid fa-envelope"></i>
+<span>nagercoilbuilders2@gmail.com</span>
+</div>
+
+<div class="contact-item">
+<i class="fa-solid fa-globe"></i>
+<span>www.nagercoilbuilders.com</span>
+</div>
+
+<div class="contact-item">
+<i class="fa-solid fa-location-dot"></i>
+<span>4/26A Adaikalapattinam, Pavoorrchatram.</span>
+</div>
+
+</div>
+
+</div>
+
+</footer>
+</body>
+</html>

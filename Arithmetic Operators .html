@@ -1,0 +1,108 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Arithmetic Operators</title>
+    </head>
+    <body>
+        <h1>1.Simple Calculator</h1>
+        <script>
+            
+let a = 20;
+let b = 5;
+
+
+
+document.write("Addition: " + (a + b) + "<br>");
+document.write("Subtraction: " + (a - b) + "<br>");
+document.write("Multiplication: " + (a * b) + "<br>");
+document.write("Division: " + (a / b) + "<br>");
+</script>
+<h1>2.GST Calculator</h1>
+<script>
+let amount = 1000;
+let gst = amount * 0.18;
+let total = amount + gst;
+
+document.write("GST: " + gst + "<br>");
+document.write("Total Amount: " + total);
+</script>
+<h1>3.Discount Calculator</h1>
+<script>
+let price = 2000;
+let discount = 20;
+
+let discountAmount = price * discount / 100;
+let finalPrice = price - discountAmount;
+
+document.write("Final Price: " + finalPrice);
+</script>
+<h1>4.Percentage Calculator</h1>
+<script>
+let weight = 60;
+let height = 1.6;
+
+let bmi = weight / (height * height);
+
+document.write("BMI: " + bmi);
+</script>
+<h2>5.Age Calculator</h2>
+<script>
+
+let birthYear = 2000;
+let currentYear = 2026;
+
+let age = currentYear - birthYear;
+
+document.write("Birth Year = " + birthYear + "<br>");
+document.write("Current Year = " + currentYear + "<br>");
+document.write("Age = " + age);
+
+</script>
+<h1>6.Simple Interest Calculator</h1>
+<script>
+
+let p = 10000;
+let r = 5;
+let t = 2;
+
+let si = (p * r * t) / 100;
+
+document.write("Principal = " + p + "<br>");
+document.write("Rate = " + r + "%<br>");
+document.write("Time = " + t + " years<br>");
+document.write("Simple Interest = " + si);
+
+</script>
+<h1>7.Electricity Bill Calculator</h1>
+<script>
+
+let units = 150;
+let rate = 5;
+
+let bill = units * rate;
+
+document.write("Units Consumed = " + units + "<br>");
+document.write("Rate per Unit = " + rate + "<br>");
+document.write("Electricity Bill = " + bill);
+
+</script>
+<script>
+
+let minutes = 130;
+
+let hours = Math.floor(minutes / 60);
+let remaining = minutes % 60;
+
+document.write("Minutes = " + minutes + "<br>");
+document.write("Hours = " + hours + "<br>");
+document.write("Remaining Minutes = " + remaining);
+
+</script>
+<body>
+    <h1>time Calculator</h1>
+    
+</body>
+</body>
+    </html>

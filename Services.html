@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagercoil Buliders</title>
+    <Style>
+         *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        /* Navbar */
+        .navbar{
+            background:#060c3b;   /* Dark Blue */
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 80px;
+        }
+
+        /* Logo Section */
+        .logo{
+            display:flex;
+            align-items:center;
+            gap:10px;
+        }
+
+        .logo img{
+            width:50px;
+        }
+
+        .logo-text{
+            color:#f4b400; /* Yellow */
+            font-weight:bold;
+            font-size:16px;
+        }
+
+        /* Menu */
+        .nav-links{
+            display:flex;
+            align-items:center;
+            gap:35px;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#f4b400;
+        }
+
+        /* Enquiry Button */
+        .enquiry-btn{
+            background:#f4b400;
+            color:black;
+            padding:10px 20px;
+            border-radius:6px;
+            font-weight:bold;
+        }
+
+        .enquiry-btn:hover{
+            background:white;
+            color:#060c3b;
+        }
+
+        /* Responsive */
+        @media(max-width:900px){
+            .navbar{
+                padding:15px 30px;
+                flex-direction:column;
+                gap:15px;
+            }
+
+            .nav-links{
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:20px;
+            }}
+            .building-section{
+width:100%;
+height:600px;
+overflow:hidden;
+}
+
+.building-section img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+body{
+background:#f2f2f2;
+}
+
+/* SECTION */
+.services{
+padding:80px 60px;
+text-align:center;
+}
+
+/* HEADING */
+.services h2{
+font-size:42px;
+margin-bottom:25px;
+}
+
+.services h2 span{
+color:#f4b400;
+}
+
+/* PARAGRAPH */
+.services p{
+max-width:900px;
+margin:0 auto 60px auto;
+line-height:1.9;
+font-size:20px;
+color:#333;
+}
+
+/* IMAGE ROW */
+.service-row{
+display:flex;
+gap:40px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+/* CARD */
+.service-card{
+position:relative;
+width:500px;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.service-card img{
+width:100%;
+height:350px;
+object-fit:cover;
+display:block;
+}
+
+/* BUTTON */
+.service-btn{
+position:absolute;
+bottom:20px;
+left:20px;
+background:#0a1a75;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.service-btn:hover{
+background:#1626a8;
+}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+.service-card{
+width:100%;
+}
+}body{
+background:#f4f4f4;
+}
+
+/* FOOTER */
+.footer{
+background:#050b3c;
+color:white;
+padding:70px 80px;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:40px;
+}
+
+/* COLUMN */
+.footer-col{
+flex:1;
+min-width:250px;
+}
+
+/* LOGO */
+.logo{
+font-weight:bold;
+font-size:20px;
+margin-bottom:20px;
+color:#f4b400;
+}
+
+.footer p{
+line-height:1.8;
+margin-bottom:20px;
+}
+
+/* HEADINGS */
+.footer h3{
+color:#f4b400;
+margin-bottom:20px;
+font-size:24px;
+}
+
+/* LINKS */
+.footer ul{
+list-style:none;
+}
+
+.footer ul li{
+margin-bottom:15px;
+}
+
+.footer ul li a{
+text-decoration:none;
+color:white;
+}
+
+.footer ul li a:hover{
+color:#f4b400;
+}
+
+/* CONTACT ITEMS */
+.contact-item{
+display:flex;
+align-items:flex-start;
+gap:15px;
+margin-bottom:20px;
+}
+
+.contact-item i{
+background:#f4b400;
+color:#050b3c;
+padding:10px;
+border-radius:50%;
+}
+
+/* SOCIAL ICONS */
+.social{
+display:flex;
+gap:15px;
+margin-top:20px;
+}
+
+.social i{
+font-size:28px;
+cursor:pointer;
+}
+
+.social i:hover{
+color:#f4b400;
+}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+.footer-container{
+flex-direction:column;
+}
+}
+
+
+
+
+    </Style>
+</head>
+<body>
+     <nav class="navbar">
+        <!-- Logo -->
+        <div class="logo">
+            <img src="imag/logo.jpg" alt="logo">
+            <div class="logo-text"></div>
+        </div>
+
+        <!-- Menu -->
+        <div class="nav-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="Plan&pricing.html">Plan & Pricing</a>
+            <a href="Projects.html">Projects</a>
+            <a href="enquiry.html" class="enquiry-btn">Enquiry</a>
+        </div>
+    </nav>
+    <section class="building-section">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80" alt="Apartment Building">
+</section>
+<section class="services">
+
+<h2><span>Services</span> We Provide</h2>
+
+<p>
+We offer a comprehensive range of construction services, including residential and commercial building, renovation, interior design, and project management. Our skilled team ensures high-quality craftsmanship, timely delivery, and cost-effective solutions. From concept to completion, we turn your ideas into reality with excellence and reliability.
+</p>
+
+<div class="service-row">
+
+<div class="service-card">
+<img src="imag/40dfd225e5f24c834242b61979650d83.png" alt="Consulting">
+<button class="service-btn">Consulting</button>
+</div>
+
+<div class="service-card">
+<img src="imag/8ea5e1978a24e85141f5369fd6b00ed1.png" alt="Estimate">
+<button class="service-btn">Estimate</button>
+</div>
+<div class="service-card">
+<img src="imag/19074.png" alt="Flooring Work">
+<button class="service-btn">Flooring Work</button>
+</div>
+
+<div class="service-card">
+<img src="imag/image 6.png" alt="Construction">
+<button class="service-btn">Construction</button>
+</div>
+<div class="service-card">
+<img src="imag/9d34c47344837dd70b5e154254662a81.jpeg" alt="Plan & Design">
+<button class="service-btn">Plan & Design</button>
+</div>
+
+<div class="service-card">
+<img src="imag/istockphoto-938085736-612x612.png" alt="Painting Work">
+<button class="service-btn">Painting Work</button>
+</div>
+<div class="service-card">
+<img src="imag/3d-evalution.jpeg" alt="3D Evlation Design">
+<button class="service-btn">3D Evlation design</button>
+</div>
+
+<div class="service-card">
+<img src="imag/electri-work.png" alt="Electrical Work">
+<button class="service-btn">Electrical Work</button>
+</div>
+<div class="service-card">
+<img src="imag/renovation.png" alt="Renovation">
+<button class="service-btn">Renovation</button>
+</div>
+
+<div class="service-card">
+<img src="imag/interior-work.png" alt="Interior Work">
+<button class="service-btn">Interior Work</button>
+</div>
+<div class="service-card">
+<img src="imag/interior-desigen.png" alt="Interior Design">
+<button class="service-btn">Interior Design</button>
+</div>
+
+<div class="service-card">
+<img src="imag/carpentry-work.png" alt="Carpentry Work">
+<button class="service-btn">Carpentry Work</button>
+</div>
+</div>
+</div>
+
+
+
+</section>
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- LEFT COLUMN -->
+<div class="footer-col">
+    <img src="imag/logo.jpg" alt="logo">
+<div class="logo"></div>
+
+<p>
+Nagercoil Builders offering a range of services from residential and commercial building to interior design and renovation.
+</p>
+
+<div class="social">
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-youtube"></i>
+<i class="fa-brands fa-facebook"></i>
+</div>
+</div>
+
+<!-- MIDDLE COLUMN -->
+<div class="footer-col">
+<h3>Categories</h3>
+<ul>
+<li><a href="#">About Us</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Plans and Pricing</a></li>
+<li><a href="#">Projects</a></li>
+</ul>
+</div>
+
+<!-- RIGHT COLUMN -->
+<div class="footer-col">
+<h3>Contact Us</h3>
+
+<div class="contact-item">
+<i class="fa-solid fa-phone"></i>
+<span>+91 9597751076, 9443102048</span>
+</div>
+
+<div class="contact-item">
+<i class="fa-solid fa-envelope"></i>
+<span>nagercoilbuilders2@gmail.com</span>
+</div>
+
+<div class="contact-item">
+<i class="fa-solid fa-globe"></i>
+<span>www.nagercoilbuilders.com</span>
+</div>
+
+<div class="contact-item">
+<i class="fa-solid fa-location-dot"></i>
+<span>4/26A Adaikalapattinam, Pavoorrchatram.</span>
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>

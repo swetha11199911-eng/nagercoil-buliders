@@ -1,0 +1,451 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nagercoil buliders</title>
+
+     <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        /* Navbar */
+        .navbar{
+            background:#060c3b;   /* Dark Blue */
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 80px;
+        }
+
+        /* Logo Section */
+        .logo{
+            display:flex;
+            align-items:center;
+            gap:10px;
+        }
+
+        .logo img{
+            width:50px;
+        }
+
+        .logo-text{
+            color:#f4b400; /* Yellow */
+            font-weight:bold;
+            font-size:16px;
+        }
+
+        /* Menu */
+        .nav-links{
+            display:flex;
+            align-items:center;
+            gap:35px;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#f4b400;
+        }
+
+        /* Enquiry Button */
+        .enquiry-btn{
+            background:#f4b400;
+            color:black;
+            padding:10px 20px;
+            border-radius:6px;
+            font-weight:bold;
+        }
+
+        .enquiry-btn:hover{
+            background:white;
+            color:#060c3b;
+        }
+
+        /* Responsive */
+        @media(max-width:900px){
+            .navbar{
+                padding:15px 30px;
+                flex-direction:column;
+                gap:15px;
+            }
+
+            .nav-links{
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:20px;
+            }
+        }
+        body{
+background:#000;
+}
+
+/* HERO SECTION */
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=2000&q=80") center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+position:relative;
+}
+
+/* DARK OVERLAY */
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.4);
+}
+
+.hero-content{
+position:relative;
+max-width:700px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#f4b400;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.hero button{
+padding:12px 28px;
+background:#f4b400;
+border:none;
+font-size:18px;
+cursor:pointer;
+border-radius:6px;
+}
+
+.hero button:hover{
+background:#d89c00;
+}
+body{
+background:white;
+}
+
+/* SECTION */
+.about{
+padding:100px 80px;
+}
+
+/* HEADING */
+.about h2{
+text-align:center;
+font-size:42px;
+margin-bottom:70px;
+}
+
+.about h2 span{
+color:#f4b400;
+}
+
+/* CONTENT LAYOUT */
+.about-container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:60px;
+}
+
+/* LEFT IMAGES */
+.image-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+width:50%;
+}
+
+.image-grid img{
+width:100%;
+border-radius:30px;
+object-fit:cover;
+}
+
+/* Make middle image taller */
+.tall{
+grid-row:span 2;
+height:100%;
+}
+
+/* RIGHT TEXT */
+.about-text{
+width:45%;
+font-size:20px;
+line-height:1.9;
+color:#333;
+}
+
+.about-text span{
+color:#f4b400;
+font-weight:bold;
+}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+.about-container{
+flex-direction:column;
+}
+.image-grid{
+width:100%;
+}
+.about-text{
+width:100%;
+}
+}
+body{
+background:#f4f4f4;
+}
+
+/* FOOTER */
+.footer{
+background:#050b3c;
+color:white;
+padding:70px 80px;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:40px;
+}
+
+/* COLUMN */
+.footer-col{
+flex:1;
+min-width:250px;
+}
+
+/* LOGO */
+.logo{
+font-weight:bold;
+font-size:20px;
+margin-bottom:20px;
+color:#f4b400;
+}
+
+.footer p{
+line-height:1.8;
+margin-bottom:20px;
+}
+
+/* HEADINGS */
+.footer h3{
+color:#f4b400;
+margin-bottom:20px;
+font-size:24px;
+}
+
+/* LINKS */
+.footer ul{
+list-style:none;
+}
+
+.footer ul li{
+margin-bottom:15px;
+}
+
+.footer ul li a{
+text-decoration:none;
+color:white;
+}
+
+.footer ul li a:hover{
+color:#f4b400;
+}
+
+/* CONTACT ITEMS */
+.contact-item{
+display:flex;
+align-items:flex-start;
+gap:15px;
+margin-bottom:20px;
+}
+
+.contact-item i{
+background:#f4b400;
+color:#050b3c;
+padding:10px;
+border-radius:50%;
+}
+
+/* SOCIAL ICONS */
+.social{
+display:flex;
+gap:15px;
+margin-top:20px;
+}
+
+.social i{
+font-size:28px;
+cursor:pointer;
+}
+
+.social i:hover{
+color:#f4b400;
+}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+.footer-container{
+flex-direction:column;
+}
+}
+
+</style>
+</head>
+<body>
+         <nav class="navbar">
+        <!-- Logo -->
+        <div class="logo">
+            <img src="imag/logo.jpg" alt="logo">
+            <div class="logo-text">NAGERCOIL BUILDERS</div>
+        </div>
+
+        <!-- Menu -->
+        <div class="nav-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="Plan&pricing.html">Plan & Pricing</a>
+            <a href="#">Projects</a>
+            <a href="#popup" class="enquiry-btn">Enquiry</a>
+        </div>
+    </nav>
+    <div class="hero">
+
+<div class="hero-content">
+<h1>Your <span>Dream</span> Home</h1>
+<p>Modern architecture built with precision and excellence.</p>
+<button>Get Started</button>
+</div>
+
+</div>
+ 
+<section class="about">
+
+<h2><span>About</span> Us</h2>
+
+<div class="about-container">
+
+<!-- LEFT SIDE IMAGES -->
+<div class="image-grid">
+
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=500&q=80" alt="Construction">
+
+<img src="https://images.unsplash.com/photo-1581090700227-1e8a7a6c1f2f?auto=format&fit=crop&w=500&q=80" class="tall" alt="Worker">
+
+<img src="imag/Group 284.png" alt="Engineer">
+
+</div>
+
+<!-- RIGHT SIDE TEXT -->
+<div class="about-text">
+<p>
+At <span>Nagercoil Builders</span> we specialize in constructing innovative and durable buildings tailored to your vision. With years of expertise and a commitment to excellence, we deliver projects that combine functionality, aesthetics, and sustainability. From design to delivery, we ensure every step of the process meets the highest standards.
+</p>
+</div>
+
+</div>
+
+</section>
+</section>
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- COLUMN 1 -->
+<div class="footer-col">
+
+<img src="imag/logo.jpg" class="logo">
+
+<p>
+Nagercoil Builders offering a range of services from residential and commercial building to interior design and renovation.
+</p>
+
+<div class="social">
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-youtube"></i>
+<i class="fa-brands fa-facebook"></i>
+</div>
+
+</div>
+
+<!-- COLUMN 2 -->
+<div class="footer-col">
+
+<h3>Categories</h3>
+
+<ul>
+<li>About Us</li>
+<li>Services</li>
+<li>Plans and Pricing</li>
+<li>Projects</li>
+</ul>
+
+</div>
+
+<!-- COLUMN 3 -->
+<div class="footer-col">
+
+<h3>Contact Us</h3>
+
+<div class="contact-item">
+<i class="fa-solid fa-phone"></i>
+<span>+91 9597751076, 9443102048</span>
+</div>
+
+<div class="contact-item">
+<i class="fa-solid fa-envelope"></i>
+<span>nagercoilbuilders2@gmail.com</span>
+</div>
+
+<div class="contact-item">
+<i class="fa-solid fa-globe"></i>
+<span>www.nagercoilbuilders.com</span>
+</div>
+
+<div class="contact-item">
+<i class="fa-solid fa-location-dot"></i>
+<span>4/26A Adaikalapattinam, Pavoorrchatram.</span>
+</div>
+
+</div>
+
+</div>
+
+</footer>
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>
